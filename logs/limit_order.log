@@ -1,0 +1,5 @@
+{"asctime": "2026-05-01 18:01:04,984", "levelname": "INFO", "name": "bot.client", "message": "GET https://demo-fapi.binance.com/fapi/v1/exchangeInfo", "params": {"symbol": "ETHUSDT"}}
+{"asctime": "2026-05-01 18:01:05,190", "levelname": "INFO", "name": "bot.client", "message": "Response 200", "url": "https://demo-fapi.binance.com/fapi/v1/exchangeInfo"}
+{"asctime": "2026-05-01 18:01:05,198", "levelname": "INFO", "name": "bot.client", "message": "POST https://demo-fapi.binance.com/fapi/v1/order", "params": {"symbol": "ETHUSDT", "side": "SELL", "type": "LIMIT", "quantity": 0.01, "price": 3200.0, "timeInForce": "GTC", "timestamp": 1777638665197}}
+{"asctime": "2026-05-01 18:01:05,393", "levelname": "INFO", "name": "bot.client", "message": "Response 200", "url": "https://demo-fapi.binance.com/fapi/v1/order"}
+{"asctime": "2026-05-01 18:01:05,394", "levelname": "INFO", "name": "bot.orders", "message": "Limit order placed successfully", "order_id": 8676549303, "status": "NEW", "executed_qty": 0.0}
