@@ -1,0 +1,140 @@
+.panel {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.header {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.formLayout {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.label {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.input, .select {
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  border-radius: 4px;
+  padding: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.input:focus, .select:focus {
+  border-color: var(--accent-amber);
+}
+.sideToggles {
+  display: flex;
+  gap: 8px;
+}
+.btnToggle {
+  flex: 1;
+  padding: 8px;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+.btnToggle.activeBuy {
+  background-color: rgba(29, 158, 117, 0.1);
+  border-color: var(--accent-teal);
+  color: var(--accent-teal);
+}
+.btnToggle.activeSell {
+  background-color: rgba(201, 64, 64, 0.1);
+  border-color: var(--accent-red);
+  color: var(--accent-red);
+}
+.twapRow {
+  display: flex;
+  gap: 8px;
+}
+.twapCol {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.submit {
+  background-color: var(--accent-amber);
+  color: #000;
+  border: none;
+  border-radius: 4px;
+  padding: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+}
+.submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.error {
+  color: var(--accent-red);
+  font-size: 12px;
+  margin-top: -2px;
+}
+.formError {
+  margin-top: 8px;
+}
+.resultPanel {
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.resultHeader {
+  color: var(--accent-teal);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.resultRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+.newOrderBtn {
+  background-color: var(--accent-amber);
+  color: #000;
+  border: none;
+  border-radius: 4px;
+  padding: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 16px;
+}
+.mono {
+  font-family: var(--font-mono);
+  color: var(--text-primary);
+}
+.spinner {
+  text-align: center;
+  padding: 20px;
+  color: var(--accent-amber);
+  font-size: 14px;
+}
