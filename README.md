@@ -20,6 +20,7 @@ trading_bot/
 │   ├── market_order.log   # Sample MARKET order log (live run)
 │   ├── limit_order.log    # Sample LIMIT order log (live run)
 │   └── trading_bot.log    # Full structured JSON log of the session
+├── frontend/              # Bonus: React Trading Terminal UI
 ├── requirements.txt
 └── README.md
 ```
